@@ -22,6 +22,10 @@ I work at the intersection of **Machine Learning** and **Software Engineering**,
 
 Currently exploring **Generative AI**, **AI Agents**, and **retrieval systems** while strengthening my foundations in **Deep Learning, Computer Vision, and scalable backend systems**.
 
+<a href="https://amitraj.tech/">
+  <img src="https://img.shields.io/badge/Portfolio-087D8C?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+</a>
+
 <br/>
 
 <!-- Tech Stack -->
@@ -113,7 +117,7 @@ Currently exploring **Generative AI**, **AI Agents**, and **retrieval systems** 
 |  ☁️ | **Certified** | Azure AI Engineer Associate              |
 |  ☁️ | **Certified** | Azure Developer Associate                |
 |  💻 | **700+**      | DSA Problems Solved                      |
-|  ⭐  | **1800+**     | LeetCode Rating                          |
+|  ⭐  | **1900+**     | LeetCode Rating                          |
 |  🚀 | **15+**       | Hackathons & Coding Contests             |
 
 </div>
